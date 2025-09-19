@@ -1,0 +1,429 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Potta+One&display=swap');
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+  --secondaryColor: #353535;
+  --primaryColor: #fc0;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* outline: 1px solid red; */
+}
+ul,li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+h1,h2,h3,h4,h5,h6,ul,li,span,p{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: var(--font-family) ;
+}
+.button{
+font-weight: 500;
+padding: 16px 18px;
+font-size: 20px;
+line-height: 180%;
+color: #353535;
+display: inline-flex;
+align-items: center;
+gap: 12px;
+}
+.button-primary{
+color: #fff;
+border-radius: 20px;
+background-color: var(--primaryColor);
+padding: 16px 43px;
+}
+.button-secondary{
+border: 1px solid #000;
+border-radius: 20px;
+}
+.button span{
+    margin-left: 11px;
+}
+/* Navbar Starts */
+
+nav .navbar-toggler{
+    border: 0;
+    box-shadow: none !important;
+}
+#myMenu ul li a{
+font-weight: 500;
+font-size: 15px;
+line-height: 200%;
+color: var(--secondaryColor);
+text-transform: uppercase;
+padding: 18px 22px 5px;
+position: relative;
+}
+#myMenu ul li a::after{
+    content: "";
+    width: 0%;
+    height: 1px;
+    background-color: var(--secondaryColor);
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    transition: 0.35s;
+}
+#myMenu ul li:hover a::after{
+    width: 100%;
+}
+/* Navbar Ends */
+/* Banner Starts */
+#banner{
+    padding: 56px 0 125px;
+}
+#banner .banner_cnt h4{
+font-weight: 400;
+font-size: 24px;
+color: var(--secondaryColor);
+}
+#banner .banner_cnt h4 span{
+    margin-left: 19px;
+}
+#banner .banner_cnt h1{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: var(--secondaryColor);
+    padding: 15px 0 25px;
+}
+#banner .banner_cnt p{
+font-weight: 400;
+font-size: 20px;
+line-height: 180%;
+color: var(--secondaryColor);
+padding-bottom: 45px;
+}
+#banner .banner_cnt .button-primary{
+    margin-right: 40px;}
+
+#banner .social{
+    margin-top: 66px;
+}
+#banner .social h4{
+font-weight: 500;
+font-size: 22px;
+line-height: 180%;
+color: var(--secondaryColor);
+}
+
+#banner .social a{
+    width: 40px;
+    height: 40px;
+    background-color: #f4f3f3;;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-right: 8px;
+    color: var(--secondaryColor);
+}
+/* Banner Ends */
+/* About Starts */
+#about{
+    background-color: #FFCC00;
+    margin-bottom: 151px;
+}
+#about .about_cnt h4{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    color: #353535;
+    margin-bottom: 26px;
+}
+#about .about_cnt p{
+font-weight: 400;
+font-size: 20px;
+line-height: 190%;
+color: #353535;
+margin-bottom: 43px;
+}
+.button-about{
+    padding: 17px 43px;
+}
+#about{
+    position: relative;
+}
+#about .circle-img{
+    position: absolute;
+    right: 50px;
+    bottom: 0;
+}
+/* About Ends */
+
+/* Service Starts */
+#service{
+    margin-bottom: 166px;
+}
+#service .service-card{
+    border-radius: 20px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+    background: #fff;
+    text-align: center;
+    padding: 39px 47px 57px;
+}
+#service .service-card h4{
+font-weight: 600;
+font-size: 22px;
+line-height: 180%;
+text-align: center;
+color: #353535;
+margin: 18px 0 14px;
+}
+#service .service-card p{
+font-weight: 400;
+font-size: 16px;
+line-height: 190%;
+text-align: center;
+color: #7a7a7a;
+}
+#service .service-card .service-img{
+    padding: 39px 0 0px;
+}
+/* Service Ends */
+
+/* Brand Starts */
+#brand{
+    margin-bottom: 147px;
+    position: relative;
+}
+#brand .container{
+    background-color: #FFCC00;
+    border-radius: 30px;
+}
+#brand .brand-img{
+    padding: 0;
+    display: inline-block;
+}
+#brand .brand-cnt h3{
+font-weight: 700;
+font-size: 44px;
+color: #353535;
+padding: 23px 0 21px;
+}
+#brand .brand-cnt p{
+font-weight: 400;
+font-size: 18px;
+line-height: 190%;
+color: #353535;
+padding-bottom: 35px;
+}
+#brand .brand-button{
+    padding: 18px 38px;
+}
+#brand .brand-img{
+    margin-bottom: -5px;
+    padding-left: 10px;
+}
+#brand .container{
+    position: relative;
+}
+#brand .brand-cnt img{
+    position: absolute;
+    bottom: 99px;
+    padding-left: 17px;
+}
+#brand .brand-trio{
+    position: absolute;
+    top: 0;
+    right: 64px;
+    margin: -29px 0 0 0;
+}
+/* Brand Ends */
+
+/* Help Starts */
+#help .help-img-card .row{
+  border-radius: 20px;
+  box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.09);
+  background: #fff;
+  margin-bottom: 24px;
+  padding: 17px 0 21px;
+}
+#help .help-img-card .help-txt h4{
+font-weight: 600;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+}
+#help .help-img-card .help-txt p{
+font-weight: 500;
+font-size: 12px;
+line-height: 180%;
+color: #353535;
+}
+
+#help .help-cnt h3{
+font-weight: 700;
+font-size: 50px;
+text-align: right;
+color: #353535;
+}
+#help .help-cnt p{
+font-weight: 400;
+font-size: 20px;
+line-height: 190%;
+text-align: right;
+color: #353535;
+margin: 24px 0 32px;
+}
+#help .help-cnt .help-project h4{
+font-weight: 700;
+font-size: 40px;
+text-align: right;
+color: #353535;
+}
+#help .help-cnt .help-project span{
+font-weight: 500;
+font-size: 14px;
+line-height: 180%;
+color: #353535;
+text-align: right;
+display: block;
+}
+/* Help Ends */
+
+/*Experience Starts */
+
+#experience h2{
+    padding: 225px 0 79px;
+}
+#experience h2{
+font-family: var(--second-family);
+font-weight: 700;
+font-size: 50px;
+text-align: center;
+color: #353535;
+}
+#experience .timelineItem h3{
+font-weight: 600;
+font-size: 24px;
+line-height: 180%;
+color: #353535;
+}
+#experience .timelineItem p{
+font-weight: 500;
+font-size: 18px;
+line-height: 180%;
+color: #7a7a7a;
+}
+#experience .timelineItem .designation{
+    border-right: 2px dashed #7a7a7a;
+    padding: 22px 0 109px;
+    position: relative;
+}
+#experience .timelineItem .designation::after{
+    content: '';
+    width: 42px;
+    height: 42px;
+    border: 2px dashed #7a7a7a;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    right: -21px;
+    top: -21px;
+}
+#experience .timelineItem .designation::before{
+    content: '';
+    width: 20px;
+    height: 20px;
+    background-color: green;
+    border-radius: 50%;
+    position: absolute;
+    z-index: 9;
+    right: -10px;
+    top: -10px;
+    }
+
+#experience .timelineItem.green .designation::before{
+    background-color: #52ab70;;
+}
+#experience .timelineItem.red .designation::before{
+    background-color: #f17676;;
+}
+#experience .timelineItem.yellow .designation::before{
+    background-color: #ffd233;;
+}
+/*Experience Ends */
+
+/* Expertise Starts */
+#expertise{
+    padding: 289px 0 146px;
+}
+#expertise .skills ul{
+    justify-content: center;
+}
+#expertise .skills ul li button{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+padding: 16px 64px;
+border-radius: 20px;
+}
+#expertise .skills ul li button.active{
+    background-color: transparent;
+    outline: 1px solid #353535;
+}
+.skill_card h4{
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+}
+.skill_card .progressbar{
+    width: 100%;
+    max-width: 380px;
+    background-color: #d9d9d9;
+    height: 6px;
+    border-radius: 50px;
+    position: relative;
+}
+.skill_card .progressbar .progress{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 85%;
+    height: 100%;
+    border-radius: 50px;
+    background-color: #f16500;
+}
+.skill_card .progressbar span{
+    position: absolute;
+    left: 85%;
+    top: -30px;
+}
+#expertise .expertise_text h3{
+font-family: var(--second-family);
+font-weight: 700;
+font-size: 50px;
+color: #353535;
+}
+#expertise .expertise_text p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 200%;
+color: #7a7a7a;
+padding: 49px 0 39px;
+}
+.expert_btn{
+    background-color: #fc0;
+    color: #fff;
+}
+.skill_card{
+    padding: 20px 0;
+}
+/* Expertise Ends */
+
+

@@ -1,0 +1,192 @@
+/* Menu */
+@media (min-width: 320px) and (max-width: 767px){
+    nav {
+        box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.1);
+background: #fff;
+}
+}
+@media (min-width: 320px){
+#myMenu ul li a {
+    text-align: center;
+}
+}
+
+/* Banner */
+@media (min-width: 320px) and (max-width: 991px){
+      #banner .banner_cnt h4 {
+    text-align: center;
+    margin-top: 38px;
+}
+#banner .banner_cnt h1 {
+    text-align: center;
+}
+#banner .banner_cnt p {
+    text-align: center;
+}
+}
+@media (max-width: 991px){
+
+  #banner .banner_cnt h4 {
+    font-weight: 400;
+    font-size: 15px;
+}
+#banner .banner_cnt h4 img{
+    width: 16px;
+    height: 16px;
+}
+#banner .banner_cnt h1 {
+    font-size: 34px;
+}
+#banner .banner_cnt p {
+    font-size: 15px;
+}
+.button {
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 10px;
+}
+.button.button-secondary {
+    padding: 8px 7px;
+    
+}
+#banner .social h4 {
+    font-size: 16px;
+}
+#banner .social a{
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    border-radius: 50%;
+    margin-right: 22px;
+}
+  #banner .banner_img img{
+    margin-top: 49px;
+}
+}
+/* About */
+@media (min-width: 320px) and (max-width: 767px){
+  #about .about_img .main-img{
+    transform: scaleX(-1);
+    }
+    #about .circle-img {
+    position: absolute;
+    right: 50px;
+    top: 0;
+    transform: scaley(-1);
+    width: 100px;
+}
+#about .about_cnt h4 {
+    margin-top: 43px;
+}
+}
+/* Service */
+
+@media (min-width: 320px) and (max-width: 767px){
+
+    #service .service-card h4 {
+    
+     text-align: left;
+     font-size: 18px;
+     margin: 0;
+
+}
+    #service .service-card p {
+    font-size: 16px;
+    line-height: 190%;
+    text-align: left;
+    
+}
+    #service .service-card .service-card-img {
+    padding-bottom: 20px;
+}
+#service .service-card .service-img {
+    padding: 0px 0 18px;
+}
+#banner .social a{
+    width: 32px;
+    height: 32px;
+    background-color: #f4f3f3;;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-right: 8px;
+    color: var(--secondaryColor);
+}
+/* img, svg {
+    vertical-align: middle;
+    width: 56px;
+    height: 56px;
+} */
+}
+/* Brand */
+
+@media (min-width: 320px) and (max-width: 767px){
+    #brand .brand-cnt img {
+    display: none;
+}
+}
+/* Help */
+@media (min-width: 320px) and (max-width: 767px){
+    #help .help-cnt h3 {
+    text-align: left;
+    font-weight: 700;
+    font-size: 24px;
+    color: #353535;
+    }
+    #help .help-cnt p {
+    text-align: left;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 180%;
+    color: #7a7a7a;
+    margin: 29px 0 24px;
+}
+#help .help-cnt .help-project h4 {
+font-weight: 700;
+font-size: 24px;
+text-align: left;
+color: #353535;
+}
+#help .help-cnt .help-project span {
+text-align: left;
+display: block;    
+font-weight: 500;
+font-size: 10px;
+line-height: 180%;
+color: #353535;
+}
+#help .help-img-card{
+    margin-top: 34px;
+}
+}
+/* Experience Starts */
+@media (min-width: 320px) and (max-width: 767px){
+    #experience .timeline{
+        border-left: 2px dashed #7a7a7a;
+        padding-left: 30px;
+        max-width: 85vw;
+        margin: auto;
+    }
+    #experience .timelineItem .designation {
+    border-right: none;
+    padding: 10px 8px 5px;
+    }
+    #experience .timelineItem .designation::after {
+    right: auto;
+    top: -11px;
+    left: -41px;
+    
+}
+#experience .timelineItem .designation::before {
+    right: auto;
+    top: 0;
+    left: -29px;
+    }
+#experience .timelineItem h3 {
+    font-size: 18px;
+    
+}
+}
+
+/* Experience Ends */
